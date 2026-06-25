@@ -1,0 +1,13 @@
+# PostgreSQL
+CREATE DATABASE bitezza_db;
+
+# Environment Variables
+GEMINI_API_KEY=
+MAIL_USERNAME=
+MAIL_PASSWORD=
+DB_URL=jdbc:postgresql://localhost:5432/bitezza_db
+DB_USERNAME=
+DB_PASSWORD=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=# BiteZzaa-Backend
